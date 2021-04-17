@@ -38,6 +38,8 @@ This will automatically set the ProgramName to the active window title. Then use
 1. Open the PasswordManager and click on the according ProgramName, where you to copy the username/ password of an entry.
 2. right-click on the according entry and click "copy Username" or "copy Password"
 
+***
+
 ## Controls
 **STRG + ALT + A:**<br/>
 This key-shortcut automatically writes the username + TAB + password. If there are multiple entries to one ProgramName, a choose-box will appear. There select with the arrow-keys the needed entry and press Enter to select it.<br/>
