@@ -1,4 +1,4 @@
-# 1. What is the PasswordManager
+# What is the PasswordManager
 
 The PasswordManager is a Program written in Java. <br/>
 It is a tool to save passwords in a database and to automatically access these passwords through a key-shortcut.<br/>
